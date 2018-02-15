@@ -22,14 +22,14 @@ hostname nazwa // nadania nazwy "nazwa" hostowi
 
 no ip domain-lookup // wyłączenie przeszukiwania DNS
 
-* ////////zamiennik wyłączenia przeszukiwania DNS
+////////zamiennik wyłączenia przeszukiwania DNS
 line con 0
  transport preferred none   // wyłącza przeszukiwanie DNS na danej linii jeżeli wpiszemy błędną komendę, ale nadal pozwala nam na przeszukanie przy pomocy komendy telnet
 line aux 0
  transport preferred none
 line vty 0 4
  transport preferred none
-*/////////////
+/////////////
 
 enable secret haslo // tu haslo jest zakodowane
 
@@ -37,7 +37,7 @@ enable password cisco //tu haslo jest normalnym tekstem
 
 service password-encryption //zakodowuje wszystkie widoczne hasła znajdujące się w pliku konfiguracyjnym
 
-*///////ustawianie haseł 
+///////ustawianie haseł 
 np. 
 
 line con 0 //wejście do edycji danej linii
