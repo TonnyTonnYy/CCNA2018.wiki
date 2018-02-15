@@ -22,12 +22,12 @@ hostname nazwa // nadania nazwy "nazwa" hostowi
 
 no ip domain-lookup // wyłączenie przeszukiwania DNS
 
-////////zamiennik wyłączenia przeszukiwania DNS
-line con 0
- transport preferred none   // wyłącza przeszukiwanie DNS na danej linii jeżeli wpiszemy błędną komendę, ale nadal pozwala nam na przeszukanie przy pomocy komendy telnet
-line aux 0
- transport preferred none
-line vty 0 4
+////////zamiennik wyłączenia przeszukiwania DNS<br>
+line con 0<br>
+ transport preferred none   // wyłącza przeszukiwanie DNS na danej linii jeżeli wpiszemy błędną komendę, ale nadal pozwala nam na przeszukanie przy pomocy komendy telnet<br>
+line aux 0<br>
+ transport preferred none<br>
+line vty 0 4<br>
  transport preferred none
 /////////////
 
@@ -54,17 +54,17 @@ exit
 
 banner motd $ .... $ // ustawienie wiadomości "powitalnej", tekst wpisujemy pomiędzy dolary
 
-*/////konfiguracja interfejsu
+*/////konfiguracja interfejsu<br>
 
-int f0/0
-ip address 192.168.1.69 255.255.255.0 //ustawienie IP i maski
-ip deafult-gateway 192.168.1.1 // ustawienie bramy domyślnej
-description Connected to PC1 // opis portu
-speed 100 // ustalenie prędkości interfejsu na 100Mb/s
-duplex full // ustawienie pracy w trybie full-duplex
-switchport access vlan 11  //ustawiamy vlan przez który będzie można konfigurować interfejs
-no shutdown //włączenie interfejsu
-shutdown //wyłączenie interfejsu
+int f0/0<br>
+ip address 192.168.1.69 255.255.255.0 //ustawienie IP i maski<br>
+ip deafult-gateway 192.168.1.1 // ustawienie bramy domyślnej<br>
+description Connected to PC1 // opis portu<br>
+speed 100 // ustalenie prędkości interfejsu na 100Mb/s<br>
+duplex full // ustawienie pracy w trybie full-duplex<br>
+switchport access vlan 11  //ustawiamy vlan przez który będzie można konfigurować interfejs<br>
+no shutdown //włączenie interfejsu<br>
+shutdown //wyłączenie interfejsu<br>
  
 *////////////////////////////
 
