@@ -86,10 +86,10 @@ np.
 
 **show interface** ... // wyświetla status interfejsu
 
-**show mac address-table** // wyświetla tablicę adresów MAC
-***clear mac address-table dynamic**
+**show mac address-table** // wyświetla tablicę adresów MAC<br>
+**clear mac address-table dynamic**
 
-**show ip interface brief **// wyświetla listę interfejsów wraz z ich podstawowymi właściwościami
+**show ip interface brief** // wyświetla listę interfejsów wraz z ich podstawowymi właściwościami
 
 **show ip route** // wyświetlenie tablicy routingu
 
