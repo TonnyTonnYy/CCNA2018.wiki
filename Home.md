@@ -1,9 +1,7 @@
 Welcome to the CCNA2018 wiki!
 
 Przydatne linki :
-!!!!
 https://www.cisco.com/c/en/us/td/docs/ios/fundamentals/command/reference/cf_book/cf_s1.html
-!!!!
 http://chennaicisco.blogspot.com/2013/01/how-to-assign-password-for-privileged.html
 https://www.cisco.com/c/en/us/td/docs/ios/12_2/security/configuration/guide/fsecur_c/scfpass.pdf
 http://learn-networking.com/network-design/configure-a-router-with-packet-tracer
