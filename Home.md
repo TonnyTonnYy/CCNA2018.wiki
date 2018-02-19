@@ -14,7 +14,7 @@ https://supportforums.cisco.com/t5/lan-switching-and-routing/how-to-find-packet-
 
 **`configure terminal`** // otwarcie trybu konfiguracyjnego  
 
-**`interface`** ... // otwarcie edycji interfejsu ( f0/0=fastEthernet0/0 )
+**`interface`** ... // otwarcie edycji interfejsu (f0/0=fastEthernet0/0)
 
 **`hostname`**` nazwa` // nadania nazwy "nazwa" hostowi
 
